@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0001-two-sum) |
+| [0040-combination-sum-ii](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0045-jump-game-ii](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0055-jump-game) |
 | [0066-plus-one](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0066-plus-one) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0040-combination-sum-ii](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0040-combination-sum-ii) |
 | [0077-combinations](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0078-subsets) |
 ## Math
