@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [0680-valid-palindrome-ii](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0680-valid-palindrome-ii) |
+| [0796-rotate-string](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0796-rotate-string) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sliding Window
@@ -181,4 +182,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0316-remove-duplicate-letters](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0316-remove-duplicate-letters) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
