@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0278-first-bad-version) |
 | [0704-binary-search](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0704-binary-search) |
 ## Greedy
 |  |
@@ -203,4 +204,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0416-partition-equal-subset-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
