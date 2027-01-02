@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3894-traffic-signal-color](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0231-power-of-two) |
 | [0509-fibonacci-number](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0509-fibonacci-number) |
 | [3154-find-number-of-ways-to-reach-the-k-th-stair](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3154-find-number-of-ways-to-reach-the-k-th-stair) |
+| [3894-traffic-signal-color](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -210,4 +212,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0278-first-bad-version) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
