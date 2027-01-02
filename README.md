@@ -22,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0455-assign-cookies) |
 | [0704-binary-search](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0704-binary-search) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [3842-toggle-light-bulbs](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Hash Table
 |  |
@@ -33,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0409-longest-palindrome](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0409-longest-palindrome) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1796-second-largest-digit-in-a-string](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/1796-second-largest-digit-in-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0179-largest-number) |
 | [0347-top-k-frequent-elements](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0347-top-k-frequent-elements) |
 | [0455-assign-cookies](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/0455-assign-cookies) |
+| [3842-toggle-light-bulbs](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -215,5 +218,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [3842-toggle-light-bulbs](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/Gauravk-maker/Repository-Name-leetcode-solutions/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
